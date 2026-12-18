@@ -1,3 +1,34 @@
+# SpeedRun Ethereum · Challenge 5: Oracles
+
+| Mục | Link |
+|---|---|
+| Trạng thái trên SpeedRun Ethereum | **ACCEPTED** (19/12/2026) |
+| App trên Vercel (mạng Sepolia) | https://challenge-5-gules.vercel.app |
+| Contract `OptimisticOracle` trên Sepolia (đã verify, địa chỉ đã nộp) | https://sepolia.etherscan.io/address/0x7bb871c067e4af58031d30e9c381a393dce481e6 |
+| `Decider` (đã verify) | https://sepolia.etherscan.io/address/0xfc57c6be4fad50d8a2cf0c8f196769e51af30a5e |
+| `WhitelistOracle` (đã verify) | https://sepolia.etherscan.io/address/0xc5ac83e0f47b034d9e4392409acd306921462694 |
+| `StakingOracle` (đã verify) | https://sepolia.etherscan.io/address/0xcc2af6e068e26c15c77761466da7868e4c83a420 |
+| `ORA` token (đã verify) | https://sepolia.etherscan.io/address/0x366402b84f49154384c546173c581f0ec4c76287 |
+
+Code bài làm:
+- [`packages/hardhat/contracts/00_Whitelist/WhitelistOracle.sol`](packages/hardhat/contracts/00_Whitelist/WhitelistOracle.sol)
+- [`packages/hardhat/contracts/01_Staking/StakingOracle.sol`](packages/hardhat/contracts/01_Staking/StakingOracle.sol)
+- [`packages/hardhat/contracts/02_Optimistic/OptimisticOracle.sol`](packages/hardhat/contracts/02_Optimistic/OptimisticOracle.sol)
+
+Kết quả `yarn test` (81 passing):
+
+![yarn test: OptimisticOracle checkpoint 4, 5](docs/ch5-yarn-test-1.png)
+
+![yarn test: OptimisticOracle checkpoint 6, StakingOracle](docs/ch5-yarn-test-2.png)
+
+![yarn test: StakingOracle, WhitelistOracle, 81 passing](docs/ch5-yarn-test-3.png)
+
+Trạng thái bài nộp trên SpeedRun Ethereum:
+
+![submission accepted](docs/ch5-submission-accepted.png)
+
+---
+
 # 🏗 Scaffold-ETH 2
 
 <h4 align="center">
